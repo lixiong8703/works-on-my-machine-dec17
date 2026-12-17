@@ -23,7 +23,7 @@ Chosen from 18 candidate lines by elimination tournament (first-read laugh first
 ```sh
 node main.ts            # writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt)
 ```
-Zero dependencies, no network, deterministic. The entry text and its self-check live in `entry.ts`; `main.ts` only validates and writes. The program self-checks before writing: 1–280 code points, exactly one line, not only whitespace, no links or placeholders, no control characters, names this machine and the README; the file is written as UTF-8 with no trailing newline.
+Zero dependencies, no network, deterministic. The entry text and its self-check live in `entry.ts`; `main.ts` only validates and writes. The program self-checks before writing: 1–280 code points, exactly one line, not only whitespace, no links or placeholders, no control characters, names this machine and the README; the file is written as UTF-8 with no trailing newline, then read back and compared byte for byte so a truncated write fails loudly instead of reaching the gate.
 
 ## License
 MIT — see [LICENSE](LICENSE).
